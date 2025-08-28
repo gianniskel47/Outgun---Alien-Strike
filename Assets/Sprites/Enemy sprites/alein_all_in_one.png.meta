@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: a71b5564d806af3428e664c881cfe6a2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5017292385398060792
+    second: alein_all_in_one_0
+  - first:
+      213: -665761051112384482
+    second: alein_all_in_one_1
+  - first:
+      213: 964754830153042652
+    second: alein_all_in_one_2
+  - first:
+      213: 7570053825012159237
+    second: alein_all_in_one_3
+  - first:
+      213: 697444139257335801
+    second: alein_all_in_one_4
+  - first:
+      213: -5041893886151324548
+    second: alein_all_in_one_5
+  - first:
+      213: -579417060143426570
+    second: alein_all_in_one_6
+  - first:
+      213: 4005498942791154575
+    second: alein_all_in_one_7
+  - first:
+      213: -7389656373088108148
+    second: alein_all_in_one_8
+  - first:
+      213: 107065747199944179
+    second: alein_all_in_one_9
+  - first:
+      213: 6745686474705213524
+    second: alein_all_in_one_10
+  - first:
+      213: 1705856983407203832
+    second: alein_all_in_one_11
+  - first:
+      213: -8755246242736798180
+    second: alein_all_in_one_12
+  - first:
+      213: 5550991669030493549
+    second: alein_all_in_one_13
+  - first:
+      213: -7215749210166731544
+    second: alein_all_in_one_14
+  - first:
+      213: -6246531969256187564
+    second: alein_all_in_one_15
+  - first:
+      213: -588182714518660746
+    second: alein_all_in_one_16
+  - first:
+      213: 8810935225170691955
+    second: alein_all_in_one_17
+  - first:
+      213: 5947502973220679064
+    second: alein_all_in_one_18
+  - first:
+      213: 5186825249498421060
+    second: alein_all_in_one_19
+  - first:
+      213: -8517877202748022404
+    second: alein_all_in_one_20
+  - first:
+      213: 670303967888768804
+    second: alein_all_in_one_21
+  - first:
+      213: -4479282584340559408
+    second: alein_all_in_one_22
+  - first:
+      213: 7497314143246613545
+    second: alein_all_in_one_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: alein_all_in_one_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 401
+        width: 81
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f67ced77d001a540800000000000000
+      internalID: 5017292385398060792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_1
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 400
+        width: 81
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18d723f9ddb2c6f0800000000000000
+      internalID: -665761051112384482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_2
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 400
+        width: 81
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda4d92186f736d00800000000000000
+      internalID: 964754830153042652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_3
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 400
+        width: 81
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503df6298db3e0960800000000000000
+      internalID: 7570053825012159237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_4
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 400
+        width: 81
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff8c1bdfb1dda900800000000000000
+      internalID: 697444139257335801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_5
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 400
+        width: 81
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c8cb04938970ab0800000000000000
+      internalID: -5041893886151324548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_6
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 400
+        width: 81
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f39951f04f75f7f0800000000000000
+      internalID: -579417060143426570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_7
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 400
+        width: 81
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8bf4410114669730800000000000000
+      internalID: 4005498942791154575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_8
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 400
+        width: 81
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81c1e54eaaa27990800000000000000
+      internalID: -7389656373088108148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_9
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 401
+        width: 81
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5e675dabf5c7100800000000000000
+      internalID: 107065747199944179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_10
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 209
+        width: 81
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45816facb1e7d9d50800000000000000
+      internalID: 6745686474705213524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_11
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 209
+        width: 81
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f51b9d63eb6ca710800000000000000
+      internalID: 1705856983407203832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_12
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 209
+        width: 81
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c168994fded1f7680800000000000000
+      internalID: -8755246242736798180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_13
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 209
+        width: 82
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d17b73385190d40800000000000000
+      internalID: 5550991669030493549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_14
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 211
+        width: 78
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecd4b3f2528cdb90800000000000000
+      internalID: -7215749210166731544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_15
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 212
+        width: 76
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4591d5ef44cdf49a0800000000000000
+      internalID: -6246531969256187564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_16
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 212
+        width: 76
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679171effea56d7f0800000000000000
+      internalID: -588182714518660746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_17
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 212
+        width: 76
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377864ba7eab64a70800000000000000
+      internalID: 8810935225170691955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_18
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 211
+        width: 80
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89de5636176c98250800000000000000
+      internalID: 5947502973220679064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_19
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 209
+        width: 83
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447516c551e4bf740800000000000000
+      internalID: 5186825249498421060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_20
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 17
+        width: 81
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c716ec150db6ac980800000000000000
+      internalID: -8517877202748022404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_21
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 17
+        width: 81
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f7b8948e56d4900800000000000000
+      internalID: 670303967888768804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_22
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 20
+        width: 81
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d989c7c83466d1c0800000000000000
+      internalID: -4479282584340559408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alein_all_in_one_23
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 18
+        width: 81
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cf9b5ad7fcb0860800000000000000
+      internalID: 7497314143246613545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      alein_all_in_one_0: 5017292385398060792
+      alein_all_in_one_1: -665761051112384482
+      alein_all_in_one_10: 6745686474705213524
+      alein_all_in_one_11: 1705856983407203832
+      alein_all_in_one_12: -8755246242736798180
+      alein_all_in_one_13: 5550991669030493549
+      alein_all_in_one_14: -7215749210166731544
+      alein_all_in_one_15: -6246531969256187564
+      alein_all_in_one_16: -588182714518660746
+      alein_all_in_one_17: 8810935225170691955
+      alein_all_in_one_18: 5947502973220679064
+      alein_all_in_one_19: 5186825249498421060
+      alein_all_in_one_2: 964754830153042652
+      alein_all_in_one_20: -8517877202748022404
+      alein_all_in_one_21: 670303967888768804
+      alein_all_in_one_22: -4479282584340559408
+      alein_all_in_one_23: 7497314143246613545
+      alein_all_in_one_3: 7570053825012159237
+      alein_all_in_one_4: 697444139257335801
+      alein_all_in_one_5: -5041893886151324548
+      alein_all_in_one_6: -579417060143426570
+      alein_all_in_one_7: 4005498942791154575
+      alein_all_in_one_8: -7389656373088108148
+      alein_all_in_one_9: 107065747199944179
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

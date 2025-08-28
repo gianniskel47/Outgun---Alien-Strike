@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: 4bb02c631b455ac45a9faabf110307d6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6405264574359107301
+    second: out gun level 1_stars_0
+  - first:
+      213: -694081368500532643
+    second: out gun level 1_stars_1
+  - first:
+      213: 5002625850820469862
+    second: out gun level 1_stars_2
+  - first:
+      213: 9202896288780847022
+    second: out gun level 1_stars_3
+  - first:
+      213: -8475064582789756584
+    second: out gun level 1_stars_4
+  - first:
+      213: -1961312386865143856
+    second: out gun level 1_stars_5
+  - first:
+      213: 2993564927095854905
+    second: out gun level 1_stars_6
+  - first:
+      213: 5203074518104008232
+    second: out gun level 1_stars_7
+  - first:
+      213: -4332832300279853769
+    second: out gun level 1_stars_8
+  - first:
+      213: 6295648497523057699
+    second: out gun level 1_stars_9
+  - first:
+      213: -8296903499373272818
+    second: out gun level 1_stars_10
+  - first:
+      213: -4807845866733016649
+    second: out gun level 1_stars_11
+  - first:
+      213: 4215808581537821844
+    second: out gun level 1_stars_12
+  - first:
+      213: 2481241445587770236
+    second: out gun level 1_stars_13
+  - first:
+      213: -8650196580975922870
+    second: out gun level 1_stars_14
+  - first:
+      213: -3674123241884445272
+    second: out gun level 1_stars_15
+  - first:
+      213: -1195369786477982123
+    second: out gun level 1_stars_16
+  - first:
+      213: 8840313057951780043
+    second: out gun level 1_stars_17
+  - first:
+      213: 7640872579781585514
+    second: out gun level 1_stars_18
+  - first:
+      213: -3454208063046446564
+    second: out gun level 1_stars_19
+  - first:
+      213: 3839121437537859971
+    second: out gun level 1_stars_20
+  - first:
+      213: 8210194570977790938
+    second: out gun level 1_stars_21
+  - first:
+      213: 212348069402334427
+    second: out gun level 1_stars_22
+  - first:
+      213: -8409503546426290628
+    second: out gun level 1_stars_23
+  - first:
+      213: -6918621713215350209
+    second: out gun level 1_stars_24
+  - first:
+      213: 1847116031568058820
+    second: out gun level 1_stars_25
+  - first:
+      213: -6183000084231181513
+    second: out gun level 1_stars_26
+  - first:
+      213: 3351487164710901371
+    second: out gun level 1_stars_27
+  - first:
+      213: -3059493361081457025
+    second: out gun level 1_stars_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: out gun level 1_stars_0
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1023
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6711f913214e850800000000000000
+      internalID: 6405264574359107301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_1
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 990
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a0f493ca02e56f0800000000000000
+      internalID: -694081368500532643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_2
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 990
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664275ec4b5ec6540800000000000000
+      internalID: 5002625850820469862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_3
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 969
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea70b856a6147bf70800000000000000
+      internalID: 9202896288780847022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_4
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 966
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859825e2aa5826a80800000000000000
+      internalID: -8475064582789756584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_5
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 969
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df545f86c408c4e0800000000000000
+      internalID: -1961312386865143856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_6
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 972
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937dd9bc0774b8920800000000000000
+      internalID: 2993564927095854905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_7
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 945
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826e97705b8053840800000000000000
+      internalID: 5203074518104008232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_8
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 936
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d0b7eaaffaed3c0800000000000000
+      internalID: -4332832300279853769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_9
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 933
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3246595e3f2ae5750800000000000000
+      internalID: 6295648497523057699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_10
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 933
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e012928e93a7bdc80800000000000000
+      internalID: -8296903499373272818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_11
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 927
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b96c8248a9174db0800000000000000
+      internalID: -4807845866733016649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_12
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 897
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494fa9f819f818a30800000000000000
+      internalID: 4215808581537821844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_13
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 873
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b5c36d2f32f6220800000000000000
+      internalID: 2481241445587770236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_14
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 882
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41b1a15a0454f780800000000000000
+      internalID: -8650196580975922870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_15
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 882
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5987ab064e20dc0800000000000000
+      internalID: -3674123241884445272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_16
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 801
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55eceb53381396fe0800000000000000
+      internalID: -1195369786477982123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_17
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 801
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc867263e91faa70800000000000000
+      internalID: 8840313057951780043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_18
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 765
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a67e3d025d90a60800000000000000
+      internalID: 7640872579781585514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_19
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 774
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1293dd51103010d0800000000000000
+      internalID: -3454208063046446564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_20
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 753
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389f70e5b9c474530800000000000000
+      internalID: 3839121437537859971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_21
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 753
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adbc8fb767870f170800000000000000
+      internalID: 8210194570977790938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_22
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 753
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4577da17962f200800000000000000
+      internalID: 212348069402334427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_23
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 759
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e8fd974117b4b80800000000000000
+      internalID: -8409503546426290628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_24
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 756
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a9e70553e1cff90800000000000000
+      internalID: -6918621713215350209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_25
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 711
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c91b888e3642a910800000000000000
+      internalID: 1847116031568058820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_26
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 699
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ba03dae22913aa0800000000000000
+      internalID: -6183000084231181513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_27
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 684
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76dfd1c1dfd28e20800000000000000
+      internalID: 3351487164710901371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: out gun level 1_stars_28
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 663
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76e21c7ffe7a85d0800000000000000
+      internalID: -3059493361081457025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      out gun level 1_stars_0: 6405264574359107301
+      out gun level 1_stars_1: -694081368500532643
+      out gun level 1_stars_10: -8296903499373272818
+      out gun level 1_stars_11: -4807845866733016649
+      out gun level 1_stars_12: 4215808581537821844
+      out gun level 1_stars_13: 2481241445587770236
+      out gun level 1_stars_14: -8650196580975922870
+      out gun level 1_stars_15: -3674123241884445272
+      out gun level 1_stars_16: -1195369786477982123
+      out gun level 1_stars_17: 8840313057951780043
+      out gun level 1_stars_18: 7640872579781585514
+      out gun level 1_stars_19: -3454208063046446564
+      out gun level 1_stars_2: 5002625850820469862
+      out gun level 1_stars_20: 3839121437537859971
+      out gun level 1_stars_21: 8210194570977790938
+      out gun level 1_stars_22: 212348069402334427
+      out gun level 1_stars_23: -8409503546426290628
+      out gun level 1_stars_24: -6918621713215350209
+      out gun level 1_stars_25: 1847116031568058820
+      out gun level 1_stars_26: -6183000084231181513
+      out gun level 1_stars_27: 3351487164710901371
+      out gun level 1_stars_28: -3059493361081457025
+      out gun level 1_stars_3: 9202896288780847022
+      out gun level 1_stars_4: -8475064582789756584
+      out gun level 1_stars_5: -1961312386865143856
+      out gun level 1_stars_6: 2993564927095854905
+      out gun level 1_stars_7: 5203074518104008232
+      out gun level 1_stars_8: -4332832300279853769
+      out gun level 1_stars_9: 6295648497523057699
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
